@@ -1,0 +1,186 @@
+{
+  "updated": "2026-12-16",
+  "source": "Notion · Formación",
+  "notion": "38455a557e7a801893a0e11ac392876a",
+  "areas": [
+    {
+      "id": "it",
+      "notion": "41555a557e7a801a8698d955a4fcbc36",
+      "name": "IT & Programming",
+      "region": "frontal",
+      "color": "#2447F9",
+      "topics": [
+        {
+          "id": "intellij",
+          "notion": "83a70a3d0f354e4990449fdd5cd61573",
+          "name": "IntelliJ IDEA",
+          "entries": [
+            { "notion": "41455a557e7a8118965bf3178bd6d1f7", "title": "Download and install IntelliJ IDEA on Windows" },
+            { "notion": "41555a557e7a81e6b53be4b4565af543", "title": "Create and run a Java project" },
+            { "notion": "41a55a557e7a81d0921cf3a34913a62c", "title": "The IntelliJ interface" },
+            { "notion": "41a55a557e7a81d28335f97c20f15e55", "title": "Run configurations" },
+            { "notion": "41a55a557e7a819c8cdded5bf7dd1764", "title": "Assisted editing" },
+            { "notion": "41c55a557e7a810cbf78dd1de43b498c", "title": "Navigation" },
+            { "notion": "41c55a557e7a81928fb1dead98882168", "title": "Refactoring" },
+            { "notion": "42855a557e7a819f8e96c1a66499d80a", "title": "Debugging" },
+            { "notion": "42955a557e7a813a9980e94759a5f8e6", "title": "Testing with JUnit" },
+            { "notion": "42955a557e7a81ff8448fd356f75dac8", "title": "Maven from the IDE" },
+            { "notion": "42955a557e7a81a08741d377b5abc4a2", "title": "Code inspections" },
+            { "notion": "42955a557e7a81a6a0a6fbceb0a07883", "title": "Code formatting" },
+            { "notion": "42955a557e7a81eebe09ff177146be87", "title": "Git in IntelliJ" }
+          ]
+        },
+        {
+          "id": "copilot",
+          "notion": "1c57f134c0ea49ee9d5ca405132ed3f5",
+          "name": "GitHub Copilot en IntelliJ",
+          "entries": [
+            { "notion": "41455a557e7a81098b57c2ea37e14f05", "title": "Qué es GitHub Copilot" },
+            { "notion": "41455a557e7a81c28c54da7a6ef439c4", "title": "Instalar Copilot en IntelliJ" },
+            { "notion": "41455a557e7a816fbaeffbf1a8263db3", "title": "Autocompletado en línea" },
+            { "notion": "41455a557e7a81fa9e82f7c816778ebe", "title": "Inline chat" },
+            { "notion": "41455a557e7a819d8ba1eda8dd42b2af", "title": "Copilot Chat (panel)" },
+            { "notion": "41455a557e7a811f81efc3a8c0cba900", "title": "Modos del chat: Ask, Plan y Agent" },
+            { "notion": "41455a557e7a81fcad67f06670f7e38f", "title": "Generar mensajes de commit" },
+            { "notion": "41455a557e7a812d824ed8c2de31abd6", "title": "Instrucciones personalizadas" }
+          ]
+        },
+        {
+          "id": "version-control",
+          "notion": "41b55a557e7a81ddbab9d470b8ff4ce5",
+          "name": "Version Control",
+          "entries": [
+            { "notion": "41b55a557e7a81f189aac2659251f1e1", "title": "Semantic Versioning" },
+            { "notion": "41b55a557e7a814d86a7d01412f090eb", "title": "Release lifecycle: SNAPSHOT, alpha, beta, RC, GA" }
+          ]
+        },
+        {
+          "id": "questions",
+          "notion": "302ca1f4130c4206b166a625603cbe36",
+          "name": "Preguntas",
+          "entries": [
+            { "notion": "41455a557e7a8176b164e68d08ccd175", "title": "¿Qué es la Toolbox App?" },
+            { "notion": "41455a557e7a81e0a83cfab59d856c8c", "title": "¿Qué diferencia hay entre Maven y Gradle?" },
+            { "notion": "41455a557e7a818c9267eaed79a25599", "title": "¿Qué es una build tool?" },
+            { "notion": "41455a557e7a817e8f87dd1a0e397c80", "title": "¿Qué versión de Java se usa más en 2026?" },
+            { "notion": "41455a557e7a81df82d2fe49046a5b9e", "title": "¿Qué significa que algo sea LTS?" },
+            { "notion": "43855a557e7a8156b1a8e362b9411445", "title": "¿Qué es la deuda técnica?" }
+          ]
+        },
+        {
+          "id": "ai-agents",
+          "notion": "42c55a557e7a811b81d2e880620930ac",
+          "name": "AI Agents",
+          "entries": [
+            { "notion": "42c55a557e7a81e78ab1d1bd9a081d70", "title": "What is an AI agent?" },
+            { "notion": "42c55a557e7a8173b622c7f3fab41f59", "title": "Why AI agents are the next big thing" },
+            { "notion": "42c55a557e7a811ba761c16706918553", "title": "The building blocks of an AI agent" },
+            { "notion": "42c55a557e7a81ef8082ff2a8d670387", "title": "Environment: the world the agent perceives and acts on" },
+            { "notion": "42c55a557e7a81bc9901ec36ab4b899f", "title": "Sensors: how the agent collects data" },
+            { "notion": "42c55a557e7a81cf9201d54f038caa88", "title": "Model: how the agent makes sense of information" },
+            { "notion": "43855a557e7a81189a20d0cbe507f0b2", "title": "Decision-making logic: rules that turn analysis into action" },
+            { "notion": "43855a557e7a813eb916c05b918df8d0", "title": "Actuators and actions: how the agent changes its environment" }
+          ]
+        },
+        {
+          "id": "go",
+          "notion": "38655a557e7a800e9067f8ec1c5f416b",
+          "name": "Go",
+          "entries": []
+        },
+        {
+          "id": "stack",
+          "notion": "38655a557e7a802fb8bad2c2c80b753c",
+          "name": "Stack For Personal Projects",
+          "entries": []
+        },
+        {
+          "id": "claude",
+          "notion": "38455a557e7a808e892fe8341c3f8546",
+          "name": "Curso Claude",
+          "entries": []
+        },
+        {
+          "id": "ai-engineer",
+          "notion": "3ad55a557e7a80099aa5dc5c7fb6e391",
+          "name": "Software to AI Engineer",
+          "entries": []
+        }
+      ]
+    },
+    {
+      "id": "english",
+      "notion": "41b55a557e7a81ffb98bd28eda04a5f5",
+      "name": "English",
+      "region": "temporal-left",
+      "color": "#0F8B8D",
+      "topics": [
+        {
+          "id": "english-course",
+          "notion": "41b55a557e7a81ffb98bd28eda04a5f5",
+          "name": "English",
+          "entries": [
+            { "notion": "41b55a557e7a81799fcbc875f7967ecb", "title": "How to study this course" },
+            { "notion": "41b55a557e7a817591b8e286222a8e8d", "title": "Your English framework" },
+            { "notion": "41c55a557e7a819bbc61ffabd629d698", "title": "The parts of an English sentence" },
+            { "notion": "41d55a557e7a8152afd4e07ba834ddcc", "title": "Nouns and pronouns" },
+            { "notion": "42855a557e7a817ea85ccf3738ee84c4", "title": "Verbs and verb phrases" },
+            { "notion": "42955a557e7a81629ad2e90b780e2874", "title": "Objects: a closer look" },
+            { "notion": "42a55a557e7a81e9bf60f1be904d68bf", "title": "Adjectives, adverbs and determiners" },
+            { "notion": "42b55a557e7a8168ae56f8aad10c3d39", "title": "Prepositions and prepositional phrases" },
+            { "notion": "42b55a557e7a8178a229e3c567312837", "title": "Conjunctions and clauses" },
+            { "notion": "42c55a557e7a81d68a30f3ff29b55817", "title": "Interjections" },
+            { "notion": "42c55a557e7a81d29457e2e241dbc21a", "title": "Four sentence types" },
+            { "notion": "43755a557e7a81b3b1e5e041989f5c46", "title": "Four sentence structures" },
+            { "notion": "43855a557e7a81c299b5d822c401d19a", "title": "Verb conjugation: 1st, 2nd and 3rd person" },
+            { "notion": "43855a557e7a8129b8e5d74ed66948b5", "title": "Subject-verb agreement" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "marketing",
+      "notion": "41555a557e7a806b9833f4c100b976dc",
+      "name": "Marketing",
+      "region": "parietal",
+      "color": "#C2410C",
+      "topics": [
+        {
+          "id": "meta-ads",
+          "notion": "67ceb1d5398b467eb337289edd6e7329",
+          "name": "Meta ADS",
+          "entries": [
+            { "notion": "41555a557e7a81ecbfb3f78f9b46a2f8", "title": "Qué es Meta ADS" },
+            { "notion": "41555a557e7a81febbc0c22672583608", "title": "Cómo crear una cuenta (portfolio + cuenta publicitaria)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "music",
+      "notion": "3c055a557e7a80d8aff8d46df949fee9",
+      "name": "FL Studio",
+      "region": "temporal-right",
+      "color": "#7C3AED",
+      "topics": [
+        {
+          "id": "fl-studio",
+          "notion": "3c055a557e7a80d8aff8d46df949fee9",
+          "name": "FL Studio: Curso Maestro",
+          "entries": []
+        }
+      ]
+    }
+  ],
+  "links": [
+    ["intellij", "copilot"],
+    ["intellij", "version-control"],
+    ["intellij", "questions"],
+    ["copilot", "ai-agents"],
+    ["claude", "ai-agents"],
+    ["ai-engineer", "ai-agents"],
+    ["ai-engineer", "claude"],
+    ["go", "stack"],
+    ["stack", "intellij"]
+  ]
+}
