@@ -4,5 +4,7 @@
 	"assets": {
 		"directory": "./dist",
 		"not_found_handling": "404-page"
-	}
+	},
+	// Needed by "npx wrangler preview", which Workers Builds runs for branches and pull requests.
+	"previews": {}
 }
