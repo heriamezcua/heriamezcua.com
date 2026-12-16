@@ -145,3 +145,72 @@ h1 span { display: block; color: var(--accent); }
   .job .when { padding-top: 0; }
 }
 dd { margin: 0; }
+
+/* ---------- skills brain (/skills) ---------- */
+.brain {
+  --bg: #E9EDF2; --ink: #101C2E; --muted: #4A586C; --accent: #2447F9;
+  position: relative; overflow: hidden;
+  background: var(--bg); color: var(--ink);
+  min-height: 800px;
+}
+.brain canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: pan-y; }
+.brain-copy {
+  position: relative; pointer-events: none;
+  display: flex; flex-direction: column; gap: 18px;
+  width: min(100%, 1320px); margin: 0 auto;
+  padding: 56px 40px 56px;
+}
+.brain-copy > * { max-width: 400px; }
+.brain-copy button { pointer-events: auto; cursor: pointer; }
+.nav a[aria-current="page"] { color: var(--accent); }
+.swatch { display: inline-block; width: 9px; height: 9px; border-radius: 50%; flex: none; }
+.areas { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; }
+.areas button {
+  display: inline-flex; align-items: center; gap: 8px;
+  padding: 6px 11px; border: 1px solid var(--c-line); border-radius: 999px;
+  background: rgba(255, 255, 255, .7); font-size: 14px;
+}
+.areas button:hover { border-color: var(--ink); }
+.areas button[aria-pressed="true"] { border-color: var(--ink); background: #FFFFFF; box-shadow: inset 0 0 0 1px var(--ink); }
+.areas .count { font-family: var(--f-mono); font-size: 12px; color: var(--muted); }
+.brain-panel {
+  pointer-events: auto;
+  padding: 2px 0 2px 14px; border-left: 2px solid var(--accent);
+  display: grid; gap: 8px; align-content: start;
+  font-size: 14px; line-height: 1.45; color: var(--muted);
+}
+.brain-panel .hint { margin: 0; }
+.brain-panel .crumb { margin: 0; display: flex; align-items: center; gap: 8px; font-family: var(--f-mono); font-size: 12.5px; }
+.brain-panel h2 { margin: 0; font-family: var(--f-display); font-weight: 700; font-size: 24px; line-height: 1.12; letter-spacing: -0.01em; color: var(--ink); text-wrap: balance; }
+.brain-panel .meta { margin: 0; font-family: var(--f-mono); font-size: 12.5px; }
+.node-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 1px; max-height: 236px; overflow: auto; }
+.node-list button {
+  width: 100%; text-align: left; padding: 4px 8px; border: 0; background: transparent;
+  color: var(--ink); font-size: 14px; line-height: 1.35; border-radius: 4px;
+}
+.node-list button:hover { background: rgba(255, 255, 255, .8); }
+.node-list button.current { background: #FFFFFF; font-weight: 500; box-shadow: inset 2px 0 0 var(--accent); }
+.brain-panel .close {
+  justify-self: start; padding: 0; border: 0; background: none;
+  font-family: var(--f-mono); font-size: 12.5px; color: var(--accent); border-bottom: 1px solid currentColor;
+}
+.area-block { display: grid; gap: 16px; padding-bottom: 28px; border-bottom: 1px solid var(--c-line); }
+.area-block h3 { display: flex; align-items: center; gap: 10px; font-size: 26px; }
+.topic { display: grid; gap: 10px; }
+.topic-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
+.topic-name {
+  padding: 0; border: 0; background: none; cursor: pointer; text-align: left;
+  font-weight: 500; font-size: 17px; color: var(--c-ink); border-bottom: 1px solid var(--c-line);
+}
+.topic-name:hover { color: var(--c-accent); border-color: currentColor; }
+.chips button { all: unset; cursor: pointer; }
+.chips li:has(button:hover) { border-color: var(--c-ink); background: #FFFFFF; }
+.chips li:has(button:focus-visible) { outline: 2px solid var(--c-accent); outline-offset: 2px; }
+
+@media (max-width: 979px) {
+  .brain { min-height: 0; }
+  .brain-copy { padding: 32px 16px 450px; gap: 14px; }
+  .brain-copy > * { max-width: none; }
+  .brain-panel h2 { font-size: 21px; }
+  .node-list { max-height: 180px; }
+}

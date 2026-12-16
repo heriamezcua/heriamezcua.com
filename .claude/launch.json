@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "astro-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "C:/Users/amezc/Documents/heriamezcua.com", "run", "dev"],
+      "port": 4321
+    }
+  ]
+}
