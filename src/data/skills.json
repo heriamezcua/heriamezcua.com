@@ -81,30 +81,6 @@
             { "notion": "43855a557e7a81189a20d0cbe507f0b2", "title": "Decision-making logic: rules that turn analysis into action" },
             { "notion": "43855a557e7a813eb916c05b918df8d0", "title": "Actuators and actions: how the agent changes its environment" }
           ]
-        },
-        {
-          "id": "go",
-          "notion": "38655a557e7a800e9067f8ec1c5f416b",
-          "name": "Go",
-          "entries": []
-        },
-        {
-          "id": "stack",
-          "notion": "38655a557e7a802fb8bad2c2c80b753c",
-          "name": "Stack For Personal Projects",
-          "entries": []
-        },
-        {
-          "id": "claude",
-          "notion": "38455a557e7a808e892fe8341c3f8546",
-          "name": "Curso Claude",
-          "entries": []
-        },
-        {
-          "id": "ai-engineer",
-          "notion": "3ad55a557e7a80099aa5dc5c7fb6e391",
-          "name": "Software to AI Engineer",
-          "entries": []
         }
       ]
     },
@@ -155,32 +131,12 @@
           ]
         }
       ]
-    },
-    {
-      "id": "music",
-      "notion": "3c055a557e7a80d8aff8d46df949fee9",
-      "name": "FL Studio",
-      "region": "temporal-right",
-      "color": "#7C3AED",
-      "topics": [
-        {
-          "id": "fl-studio",
-          "notion": "3c055a557e7a80d8aff8d46df949fee9",
-          "name": "FL Studio: Curso Maestro",
-          "entries": []
-        }
-      ]
     }
   ],
   "links": [
     ["intellij", "copilot"],
     ["intellij", "version-control"],
     ["intellij", "questions"],
-    ["copilot", "ai-agents"],
-    ["claude", "ai-agents"],
-    ["ai-engineer", "ai-agents"],
-    ["ai-engineer", "claude"],
-    ["go", "stack"],
-    ["stack", "intellij"]
+    ["copilot", "ai-agents"]
   ]
 }
