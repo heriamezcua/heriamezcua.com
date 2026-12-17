@@ -1,11 +1,11 @@
 ---
 name: revisar-formacion
-description: Revisa la sección "Formación" de Notion y pregunta a Heri, una a una, qué novedades añadir al cerebro de heriamezcua.com/skills (src/data/skills.json). Úsala cuando diga "revisa Formación", "actualiza skills", "¿hay novedades para el cerebro?" o algo parecido.
+description: Revisa la sección "Formación" de Notion y pregunta a Heri, una a una, qué novedades añadir al cerebro de la sección Skills de heriamezcua.com (src/data/skills.json). Úsala cuando diga "revisa Formación", "actualiza skills", "¿hay novedades para el cerebro?" o algo parecido.
 ---
 
-# Revisar Formación → /skills
+# Revisar Formación → sección Skills
 
-El cerebro de `/skills` se dibuja con `src/data/skills.json`. Ese archivo es una copia
+El cerebro de la sección Skills de la portada (`src/components/Skills.astro`, `#skills`) se dibuja con `src/data/skills.json`. Ese archivo es una copia
 **aprobada a mano** de la página "Formación" de Notion. Regla principal: **nada nuevo entra
 en la web sin que Heri diga que sí a esa entrada concreta.**
 
@@ -64,7 +64,7 @@ Compara por ID, sin guiones y en minúsculas, nunca por título.
    - Si un tema nuevo está claramente relacionado con otro, propón añadir el enlace en `links`.
    - Pon `updated` con la fecha de hoy.
 7. Ejecuta `npm run build` y comprueba que compila. Si el servidor de desarrollo está abierto,
-   enseña `/skills`.
+   enseña la sección Skills de la portada (`/#skills`).
 8. Resume qué se añadió, qué se rechazó y qué queda para más tarde.
 9. **Publicar es de Heri.** Haz commit solo si lo pide, y antes de `git push` pregunta siempre.
    Al subir a `main`, la web se publica.
