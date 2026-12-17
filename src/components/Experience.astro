@@ -1,10 +1,16 @@
 ---
+import { Image } from "astro:assets";
+import dxc from "../assets/logos/dxc.png";
+import euroinnova from "../assets/logos/euroinnova.png";
+
 const jobs = [
   {
     role: "Backend Software Engineer",
     from: "Sep 2024",
     to: "Present",
     place: "FDS Spain, a DXC Technology Company · Madrid, hybrid",
+    logo: dxc,
+    logoAlt: "DXC Technology",
     text: "Backend development with Java and Spring Boot microservices. REST APIs documented with OpenAPI, tests with JUnit and Mockito, Oracle Database, and CI/CD with Maven, GitLab and Jenkins.",
   },
   {
@@ -12,6 +18,8 @@ const jobs = [
     from: "Mar 2024",
     to: "Jun 2024",
     place: "Euroinnova International Online Education · Granada",
+    logo: euroinnova,
+    logoAlt: "Euroinnova International Online Education",
     text: "PHP and Laravel on the backend, JavaScript on the frontend, with Docker and Google Cloud Platform.",
   },
 ];
@@ -22,6 +30,9 @@ const jobs = [
   <div class="sec-body">
     {jobs.map((job) => (
       <div class="job">
+        <div class="job-logo">
+          <Image src={job.logo} alt={job.logoAlt} width={128} loading="lazy" decoding="async" />
+        </div>
         <h3>{job.role}</h3>
         <span class="when">
           {job.from} – {job.to === "Present" ? <span class="now">Present</span> : job.to}
