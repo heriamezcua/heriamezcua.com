@@ -1,5 +1,5 @@
-// Skills brain: every area of study is a lobe, every topic a large neuron,
-// every note a small neuron. Drag to turn it, click a neuron to open it.
+// Skills brain (the Skills section of the home page): every area of study is a lobe,
+// every topic a large neuron, every note a small neuron. Drag to turn it, click a neuron to open it.
 // Data comes from src/data/skills.json (a snapshot of the "Formación" page in Notion).
 (function () {
   'use strict';
@@ -7,7 +7,7 @@
   var dataEl = document.getElementById('brain-data');
   if (!dataEl) return;
   var DATA = JSON.parse(dataEl.textContent);
-  var root = document.getElementById('brain');
+  var root = document.getElementById('skills');
   var canvas = document.getElementById('brain-stage');
   var ctx = canvas.getContext('2d');
   var panel = document.getElementById('brain-panel');
@@ -475,18 +475,14 @@
       select(sel && sel.kind === 'area' && sel.area === A ? null : { kind: 'area', area: A });
     });
   });
-  Array.prototype.forEach.call(document.querySelectorAll('[data-node]'), function (b) {
-    b.addEventListener('click', function () {
-      var n = byId[b.getAttribute('data-node')];
-      if (!n) return;
-      select(n);
-      root.scrollIntoView({ behavior: REDUCED ? 'auto' : 'smooth', block: 'start' });
-    });
-  });
-
+  // the brain sits in the middle of the home page: only animate it while it is on screen
+  var onScreen = true;
+  if (window.IntersectionObserver) {
+    new IntersectionObserver(function (es) { onScreen = es[0].isIntersecting; }, { rootMargin: '100px' }).observe(root);
+  }
   function frame(now) {
     var dt = Math.min(50, now - (last || now)); last = now;
-    update(dt); draw();
+    if (onScreen) { update(dt); draw(); }
     requestAnimationFrame(frame);
   }
   if (window.ResizeObserver) new ResizeObserver(resize).observe(root);

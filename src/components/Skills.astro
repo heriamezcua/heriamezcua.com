@@ -1,0 +1,41 @@
+---
+import data from "../data/skills.json";
+
+// The canvas is drawn by src/scripts/brain.js from the same data.
+const topics = data.areas.flatMap((a) => a.topics);
+const notes = topics.reduce((n, t) => n + t.entries.length, 0);
+const updated = new Date(data.updated).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+const notesIn = (a: (typeof data.areas)[number]) => a.topics.reduce((n, t) => n + t.entries.length, 0);
+---
+
+<section class="brain" id="skills" aria-label="Skills">
+  <canvas id="brain-stage" aria-hidden="true"></canvas>
+  <div class="brain-copy">
+    <h2>What I've been learning <span>one neuron per note</span></h2>
+    <p class="lede">
+      Every course I take and every note I write in my study log grows this brain. Turn it around and open any neuron
+      to see what's inside.
+    </p>
+    <p class="facts">
+      {data.areas.length} areas · {topics.length} topics · {notes} notes · updated {updated}<br />
+      Synced from the "{data.source}" section of my notes.
+    </p>
+    <ul class="areas" aria-label="Areas">
+      {
+        data.areas.map((a) => (
+          <li>
+            <button type="button" data-area={a.id} aria-pressed="false">
+              <span class="swatch" style={`background:${a.color}`} />
+              {a.name}
+              <span class="count">{notesIn(a)}</span>
+            </button>
+          </li>
+        ))
+      }
+    </ul>
+    <div class="brain-panel" id="brain-panel" aria-live="polite"></div>
+  </div>
+</section>
+
+<script type="application/json" id="brain-data" set:html={JSON.stringify(data)} />
+<script src="../scripts/brain.js"></script>
