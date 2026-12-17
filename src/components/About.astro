@@ -1,4 +1,7 @@
 ---
+import { Picture } from "astro:assets";
+import portrait from "../assets/heri-about.jpg";
+
 const stack = [
   { area: "Backend", items: "Java, Spring Boot, microservices" },
   { area: "APIs", items: "REST, OpenAPI" },
@@ -9,6 +12,21 @@ const stack = [
 
 <section class="sec" id="about">
   <h2>About</h2>
+  <div class="about-grid">
+  <figure class="portrait">
+    <div class="portrait-frame">
+      <Picture
+        src={portrait}
+        alt="Heri Amezcua at sunset on a terrace above the city, with trees and bougainvillea behind him"
+        widths={[360, 540, 720, 900]}
+        sizes="(max-width: 979px) min(100vw - 32px, 360px), 380px"
+        formats={["avif", "webp"]}
+        loading="lazy"
+        decoding="async"
+      />
+    </div>
+    <figcaption><span>fig. 01</span> The person behind the endpoints</figcaption>
+  </figure>
   <div class="sec-body">
     <p>
       I'm a backend developer based in Granada, Spain. I like knowing what a feature is for before I build it, and I
@@ -43,5 +61,6 @@ const stack = [
         </dd>
       </div>
     </dl>
+  </div>
   </div>
 </section>
