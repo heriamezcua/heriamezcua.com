@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "source": "Notion · Formación",
   "notion": "38455a557e7a801893a0e11ac392876a",
   "areas": [
@@ -33,16 +33,16 @@
         {
           "id": "copilot",
           "notion": "1c57f134c0ea49ee9d5ca405132ed3f5",
-          "name": "GitHub Copilot en IntelliJ",
+          "name": "GitHub Copilot in IntelliJ",
           "entries": [
-            { "notion": "41455a557e7a81098b57c2ea37e14f05", "title": "Qué es GitHub Copilot" },
-            { "notion": "41455a557e7a81c28c54da7a6ef439c4", "title": "Instalar Copilot en IntelliJ" },
-            { "notion": "41455a557e7a816fbaeffbf1a8263db3", "title": "Autocompletado en línea" },
+            { "notion": "41455a557e7a81098b57c2ea37e14f05", "title": "What is GitHub Copilot" },
+            { "notion": "41455a557e7a81c28c54da7a6ef439c4", "title": "Installing Copilot in IntelliJ" },
+            { "notion": "41455a557e7a816fbaeffbf1a8263db3", "title": "Inline code completion" },
             { "notion": "41455a557e7a81fa9e82f7c816778ebe", "title": "Inline chat" },
             { "notion": "41455a557e7a819d8ba1eda8dd42b2af", "title": "Copilot Chat (panel)" },
-            { "notion": "41455a557e7a811f81efc3a8c0cba900", "title": "Modos del chat: Ask, Plan y Agent" },
-            { "notion": "41455a557e7a81fcad67f06670f7e38f", "title": "Generar mensajes de commit" },
-            { "notion": "41455a557e7a812d824ed8c2de31abd6", "title": "Instrucciones personalizadas" }
+            { "notion": "41455a557e7a811f81efc3a8c0cba900", "title": "Chat modes: Ask, Plan and Agent" },
+            { "notion": "41455a557e7a81fcad67f06670f7e38f", "title": "Generating commit messages" },
+            { "notion": "41455a557e7a812d824ed8c2de31abd6", "title": "Custom instructions" }
           ]
         },
         {
@@ -57,14 +57,14 @@
         {
           "id": "questions",
           "notion": "302ca1f4130c4206b166a625603cbe36",
-          "name": "Preguntas",
+          "name": "Things I looked up",
           "entries": [
-            { "notion": "41455a557e7a8176b164e68d08ccd175", "title": "¿Qué es la Toolbox App?" },
-            { "notion": "41455a557e7a81e0a83cfab59d856c8c", "title": "¿Qué diferencia hay entre Maven y Gradle?" },
-            { "notion": "41455a557e7a818c9267eaed79a25599", "title": "¿Qué es una build tool?" },
-            { "notion": "41455a557e7a817e8f87dd1a0e397c80", "title": "¿Qué versión de Java se usa más en 2026?" },
-            { "notion": "41455a557e7a81df82d2fe49046a5b9e", "title": "¿Qué significa que algo sea LTS?" },
-            { "notion": "43855a557e7a8156b1a8e362b9411445", "title": "¿Qué es la deuda técnica?" }
+            { "notion": "41455a557e7a8176b164e68d08ccd175", "title": "What is the Toolbox App?" },
+            { "notion": "41455a557e7a81e0a83cfab59d856c8c", "title": "What's the difference between Maven and Gradle?" },
+            { "notion": "41455a557e7a818c9267eaed79a25599", "title": "What is a build tool?" },
+            { "notion": "41455a557e7a817e8f87dd1a0e397c80", "title": "Which Java version is most used in 2026?" },
+            { "notion": "41455a557e7a81df82d2fe49046a5b9e", "title": "What does it mean for something to be LTS?" },
+            { "notion": "43855a557e7a8156b1a8e362b9411445", "title": "What is technical debt?" }
           ]
         },
         {
