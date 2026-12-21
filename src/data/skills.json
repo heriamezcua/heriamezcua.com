@@ -116,24 +116,6 @@
       ]
     },
     {
-      "id": "marketing",
-      "notion": "41555a557e7a806b9833f4c100b976dc",
-      "name": "Marketing",
-      "region": "parietal",
-      "color": "#C2410C",
-      "topics": [
-        {
-          "id": "meta-ads",
-          "notion": "67ceb1d5398b467eb337289edd6e7329",
-          "name": "Meta ADS",
-          "entries": [
-            { "notion": "41555a557e7a81ecbfb3f78f9b46a2f8", "title": "Qué es Meta ADS" },
-            { "notion": "41555a557e7a81febbc0c22672583608", "title": "Cómo crear una cuenta (portfolio + cuenta publicitaria)" }
-          ]
-        }
-      ]
-    },
-    {
       "id": "books",
       "notion": "43d55a557e7a81aab98ee5f8652d9c38",
       "name": "Books",
