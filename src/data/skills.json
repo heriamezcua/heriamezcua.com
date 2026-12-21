@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-21",
   "source": "Notion · Formación",
   "notion": "38455a557e7a801893a0e11ac392876a",
   "areas": [
@@ -109,7 +109,8 @@
             { "notion": "42c55a557e7a81d29457e2e241dbc21a", "title": "Four sentence types" },
             { "notion": "43755a557e7a81b3b1e5e041989f5c46", "title": "Four sentence structures" },
             { "notion": "43855a557e7a81c299b5d822c401d19a", "title": "Verb conjugation: 1st, 2nd and 3rd person" },
-            { "notion": "43855a557e7a8129b8e5d74ed66948b5", "title": "Subject-verb agreement" }
+            { "notion": "43855a557e7a8129b8e5d74ed66948b5", "title": "Subject-verb agreement" },
+            { "notion": "43955a557e7a8152a6dbe619d5eb8dbb", "title": "Simple present tense" }
           ]
         }
       ]
@@ -128,6 +129,31 @@
           "entries": [
             { "notion": "41555a557e7a81ecbfb3f78f9b46a2f8", "title": "Qué es Meta ADS" },
             { "notion": "41555a557e7a81febbc0c22672583608", "title": "Cómo crear una cuenta (portfolio + cuenta publicitaria)" }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "books",
+      "notion": "43d55a557e7a81aab98ee5f8652d9c38",
+      "name": "Books",
+      "region": "occipital",
+      "color": "#B4236B",
+      "topics": [
+        {
+          "id": "but-how-do-it-know",
+          "notion": "43d55a557e7a8182bdc6ffa7aa5984b4",
+          "name": "But How Do It Know?",
+          "entries": [
+            { "notion": "43d55a557e7a81b5a12ecf745897ded4", "title": "NAND gates: everything starts here" },
+            { "notion": "43d55a557e7a81f29127c5758a469ce7", "title": "Remembering a bit: the memory cell" },
+            { "notion": "43d55a557e7a81e6a749cf950e121a81", "title": "Bytes, registers and the bus" },
+            { "notion": "43d55a557e7a81608a69c36979caf02e", "title": "RAM: addressing memory" },
+            { "notion": "43d55a557e7a81ee9663ea3b1401e1c7", "title": "The ALU: doing arithmetic with gates" },
+            { "notion": "43d55a557e7a810b9defc6fb8e4a4fe5", "title": "The clock and the stepper" },
+            { "notion": "43d55a557e7a817f8bfcc78b930b5881", "title": "Instructions and the fetch-execute cycle" },
+            { "notion": "43d55a557e7a81cdabbcccff0979f978", "title": "Jumps and conditions" },
+            { "notion": "43d55a557e7a81738baaf0b9cc2e6e3b", "title": "Input and output" }
           ]
         }
       ]
