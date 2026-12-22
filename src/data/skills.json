@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "source": "Notion · Formación",
   "notion": "38455a557e7a801893a0e11ac392876a",
   "areas": [
@@ -64,7 +64,8 @@
             { "notion": "41455a557e7a818c9267eaed79a25599", "title": "What is a build tool?" },
             { "notion": "41455a557e7a817e8f87dd1a0e397c80", "title": "Which Java version is most used in 2026?" },
             { "notion": "41455a557e7a81df82d2fe49046a5b9e", "title": "What does it mean for something to be LTS?" },
-            { "notion": "43855a557e7a8156b1a8e362b9411445", "title": "What is technical debt?" }
+            { "notion": "43855a557e7a8156b1a8e362b9411445", "title": "What is technical debt?" },
+            { "notion": "43d55a557e7a8128aad0fd94a810acdd", "title": "What is a library in programming?" }
           ]
         },
         {
@@ -80,6 +81,30 @@
             { "notion": "42c55a557e7a81cf9201d54f038caa88", "title": "Model: how the agent makes sense of information" },
             { "notion": "43855a557e7a81189a20d0cbe507f0b2", "title": "Decision-making logic: rules that turn analysis into action" },
             { "notion": "43855a557e7a813eb916c05b918df8d0", "title": "Actuators and actions: how the agent changes its environment" }
+          ]
+        },
+        {
+          "id": "dynatrace",
+          "notion": "43e55a557e7a81da9e9aebd13c0fe44c",
+          "name": "Dynatrace",
+          "entries": [
+            { "notion": "43e55a557e7a813e9fc2de8284ba4d13", "title": "Application observability: why a telescope shop needs Dynatrace" },
+            { "notion": "43e55a557e7a815393bfc6ecd4d837b4", "title": "Why Dynatrace exists: observability and tool consolidation" },
+            { "notion": "43e55a557e7a815f93f7ed2d23c8e641", "title": "How Dynatrace works at a high level: collect, connect, find the cause" },
+            { "notion": "43e55a557e7a81709aefe9374b793f8a", "title": "Dynatrace SaaS platform: Grail, buckets and apps" },
+            { "notion": "43e55a557e7a81799886f525b33b39c6", "title": "OneAgent monitoring modes: Full-Stack, Infrastructure and Discovery" },
+            { "notion": "43e55a557e7a81f1af19ddea47217856", "title": "Processes and process groups: the program and its team" },
+            { "notion": "43e55a557e7a816687abe9fadda896e7", "title": "Applications: what the user experiences" },
+            { "notion": "43e55a557e7a81389146fb474539dc8c", "title": "Databases: what you see from the application and what you don't" },
+            { "notion": "43e55a557e7a8130bc9dee832068cb81", "title": "Services: the code that answers requests" },
+            { "notion": "43e55a557e7a812fad77cae16948f4d5", "title": "Smartscape: the live map of your environment" },
+            { "notion": "43e55a557e7a812e9356e2d9ad7c7ff3", "title": "Hosts: the machines everything runs on" },
+            { "notion": "43e55a557e7a81d7ae7cc67ce5f7eeb6", "title": "User actions: each thing the user does" },
+            { "notion": "43e55a557e7a81cba51ad62c23d23e3d", "title": "Real User Monitoring (RUM): what real people experience" },
+            { "notion": "43e55a557e7a81c0b11ee5b16adf4ac1", "title": "Session Replay: seeing what the user saw" },
+            { "notion": "43e55a557e7a8170a47ec02334f42ff8", "title": "User sessions: the whole visit" },
+            { "notion": "43e55a557e7a8158a412dde0b133db14", "title": "Synthetic monitoring: testing before users arrive" },
+            { "notion": "43e55a557e7a8112b398f06db13449b8", "title": "Agentless and mobile RUM: when auto-injection isn't possible" }
           ]
         }
       ]
