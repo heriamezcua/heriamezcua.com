@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22",
+  "updated": "2026-12-29",
   "source": "Notion · Formación",
   "notion": "38455a557e7a801893a0e11ac392876a",
   "areas": [
@@ -65,7 +65,8 @@
             { "notion": "41455a557e7a817e8f87dd1a0e397c80", "title": "Which Java version is most used in 2026?" },
             { "notion": "41455a557e7a81df82d2fe49046a5b9e", "title": "What does it mean for something to be LTS?" },
             { "notion": "43855a557e7a8156b1a8e362b9411445", "title": "What is technical debt?" },
-            { "notion": "43d55a557e7a8128aad0fd94a810acdd", "title": "What is a library in programming?" }
+            { "notion": "43d55a557e7a8128aad0fd94a810acdd", "title": "What is a library in programming?" },
+            { "notion": "44555a557e7a81be91d9e05fc81f2495", "title": "What is RAG in AI?" }
           ]
         },
         {
@@ -80,7 +81,26 @@
             { "notion": "42c55a557e7a81bc9901ec36ab4b899f", "title": "Sensors: how the agent collects data" },
             { "notion": "42c55a557e7a81cf9201d54f038caa88", "title": "Model: how the agent makes sense of information" },
             { "notion": "43855a557e7a81189a20d0cbe507f0b2", "title": "Decision-making logic: rules that turn analysis into action" },
-            { "notion": "43855a557e7a813eb916c05b918df8d0", "title": "Actuators and actions: how the agent changes its environment" }
+            { "notion": "43855a557e7a813eb916c05b918df8d0", "title": "Actuators and actions: how the agent changes its environment" },
+            { "notion": "43f55a557e7a813983dfd7a4f08a144a", "title": "The updated environment: feedback and improvement over time" },
+            { "notion": "43f55a557e7a81b9a58ff1e36a781e23", "title": "Types of AI agents: from simple to complex" },
+            { "notion": "43f55a557e7a81bc875ae59d2a451735", "title": "Five key characteristics of sophisticated agents" },
+            { "notion": "43f55a557e7a8151b0aac40cc1ee1a2a", "title": "Simple reflex agent" },
+            { "notion": "44555a557e7a8143bbc4da1bbdbecb24", "title": "Model-based reflex agent" },
+            { "notion": "44555a557e7a8144aef5ebc277f2bc61", "title": "Goal-based agent" },
+            { "notion": "44555a557e7a81d8875cc5249f8a4d17", "title": "Utility-based agent" },
+            { "notion": "44555a557e7a8188b86beed35716c5c2", "title": "Learning agent" },
+            { "notion": "44555a557e7a8182a785e80511f4c50c", "title": "Modern LLM-based agents: combining the classic types" },
+            { "notion": "44555a557e7a8143aa7bd131c71b39d3", "title": "Guiding and teaching AI agents" },
+            { "notion": "44555a557e7a81548e01e5331a2e5247", "title": "Learning from humans: human in the loop (HITL)" },
+            { "notion": "44555a557e7a8131ab9bc996a17acb0b", "title": "Learning from external systems: other agents and external sources" },
+            { "notion": "44555a557e7a81669fd3d68d0e2c8691", "title": "AI agent architecture patterns" },
+            { "notion": "44555a557e7a818fb6d3f12a73e6a5cb", "title": "LLMs vs AI workflows vs AI agents" },
+            { "notion": "44555a557e7a81f68d1fcfacb78a86e1", "title": "ReAct: how AI agents reason and act" },
+            { "notion": "44555a557e7a819c8e14fba19c4e9efa", "title": "ReWOO: reasoning without observation" },
+            { "notion": "44555a557e7a81d690f6de5b8a1a950f", "title": "Single-agent systems" },
+            { "notion": "44555a557e7a81dcbb7bebad4d415464", "title": "Multi-agent systems: manager and decentralized" },
+            { "notion": "44555a557e7a817c9200f57940408490", "title": "Implementing AI agents in practice" }
           ]
         },
         {
@@ -104,7 +124,26 @@
             { "notion": "43e55a557e7a81c0b11ee5b16adf4ac1", "title": "Session Replay: seeing what the user saw" },
             { "notion": "43e55a557e7a8170a47ec02334f42ff8", "title": "User sessions: the whole visit" },
             { "notion": "43e55a557e7a8158a412dde0b133db14", "title": "Synthetic monitoring: testing before users arrive" },
-            { "notion": "43e55a557e7a8112b398f06db13449b8", "title": "Agentless and mobile RUM: when auto-injection isn't possible" }
+            { "notion": "43e55a557e7a8112b398f06db13449b8", "title": "Agentless and mobile RUM: when auto-injection isn't possible" },
+            { "notion": "43f55a557e7a81c4b009cc96c55d69a4", "title": "Naming rules: names people can understand" },
+            { "notion": "43f55a557e7a816f9f8ecbfd851e9a69", "title": "Host groups: keeping test and production apart" },
+            { "notion": "43f55a557e7a816c9647c2e44e63d0c0", "title": "Why organize Dynatrace: finding things when there are thousands" },
+            { "notion": "43f55a557e7a81648705e32a4a2a20c0", "title": "Tags: labels to filter, alert and assign" },
+            { "notion": "43f55a557e7a81cdbbd8f5c93024bf2a", "title": "Problems: from many events to one card" },
+            { "notion": "43f55a557e7a819d9701f3c1122cd7f0", "title": "Root cause analysis: finding the first domino" },
+            { "notion": "43f55a557e7a811485a7fa8f32a89c17", "title": "Anomaly detection: how Dynatrace knows something isn't normal" },
+            { "notion": "43f55a557e7a810f925ae0441537737d", "title": "Dynatrace Intelligence and alerts: who gets told, and when" },
+            { "notion": "43f55a557e7a81da9a4dc0eb13ea9d2c", "title": "Dashboards: the state of your system on one screen" },
+            { "notion": "43f55a557e7a819aa76df974d3dca1f0", "title": "Logs and traces: what happened and where the time went" },
+            { "notion": "43f55a557e7a814998d5e18871a1d0e6", "title": "Notebooks: investigating and leaving a record" },
+            { "notion": "43f55a557e7a8112b66aff2451b53567", "title": "DQL: asking Dynatrace questions step by step" },
+            { "notion": "43f55a557e7a81f5b65cf6db16281286", "title": "Dynatrace Hub: apps, extensions and cloud connections" },
+            { "notion": "43f55a557e7a81b68e74f986487c4cca", "title": "Application Security: finding holes while the code runs" },
+            { "notion": "43f55a557e7a819abde6f428f62c70fb", "title": "Business events: from \"it works\" to \"it sells\"" },
+            { "notion": "43f55a557e7a81938c80fe265cbde410", "title": "Controlling your logs: what comes in, what is hidden, who can see it" },
+            { "notion": "43f55a557e7a814d9a5cff6cfd31bee6", "title": "Workflows and the API: letting Dynatrace do the work" },
+            { "notion": "43f55a557e7a81439191d9ef16356779", "title": "Kubernetes and the Dynatrace Operator" },
+            { "notion": "43f55a557e7a8101b5e0c593a2446677", "title": "OpenTelemetry and the OneAgent SDK: when automatic isn't enough" }
           ]
         }
       ]
@@ -135,7 +174,8 @@
             { "notion": "43755a557e7a81b3b1e5e041989f5c46", "title": "Four sentence structures" },
             { "notion": "43855a557e7a81c299b5d822c401d19a", "title": "Verb conjugation: 1st, 2nd and 3rd person" },
             { "notion": "43855a557e7a8129b8e5d74ed66948b5", "title": "Subject-verb agreement" },
-            { "notion": "43955a557e7a8152a6dbe619d5eb8dbb", "title": "Simple present tense" }
+            { "notion": "43955a557e7a8152a6dbe619d5eb8dbb", "title": "Simple present tense" },
+            { "notion": "43e55a557e7a810ab1caec7df6bc0d29", "title": "Present continuous tense" }
           ]
         }
       ]
@@ -149,18 +189,79 @@
       "topics": [
         {
           "id": "but-how-do-it-know",
-          "notion": "43d55a557e7a8182bdc6ffa7aa5984b4",
+          "notion": "44555a557e7a81b7a3e4c6bf96c986a2",
           "name": "But How Do It Know?",
           "entries": [
-            { "notion": "43d55a557e7a81b5a12ecf745897ded4", "title": "NAND gates: everything starts here" },
-            { "notion": "43d55a557e7a81f29127c5758a469ce7", "title": "Remembering a bit: the memory cell" },
-            { "notion": "43d55a557e7a81e6a749cf950e121a81", "title": "Bytes, registers and the bus" },
-            { "notion": "43d55a557e7a81608a69c36979caf02e", "title": "RAM: addressing memory" },
-            { "notion": "43d55a557e7a81ee9663ea3b1401e1c7", "title": "The ALU: doing arithmetic with gates" },
-            { "notion": "43d55a557e7a810b9defc6fb8e4a4fe5", "title": "The clock and the stepper" },
-            { "notion": "43d55a557e7a817f8bfcc78b930b5881", "title": "Instructions and the fetch-execute cycle" },
-            { "notion": "43d55a557e7a81cdabbcccff0979f978", "title": "Jumps and conditions" },
-            { "notion": "43d55a557e7a81738baaf0b9cc2e6e3b", "title": "Input and output" }
+            { "notion": "44555a557e7a816f8681d342d612a93b", "title": "Introduction" },
+            { "notion": "44555a557e7a811684fad8db36f27917", "title": "Just the Facts Ma'am" },
+            { "notion": "44555a557e7a815a8602febecd6372c1", "title": "Speed" },
+            { "notion": "44555a557e7a81b3b84afb329e6104de", "title": "Language" },
+            { "notion": "44555a557e7a81c1b7bbdbd29b8c26e3", "title": "Just a Little Bit" },
+            { "notion": "44555a557e7a81fda164ffd9bafc94aa", "title": "What the ...?" },
+            { "notion": "44555a557e7a81508dc0dd071ac95806", "title": "Simple Variations" },
+            { "notion": "44555a557e7a818a8b5bd9f355e79ee4", "title": "Diagrams" },
+            { "notion": "44555a557e7a8122a23bf0db94260aa8", "title": "Remember When" },
+            { "notion": "44555a557e7a81a08506d733198469b2", "title": "What Can We Do With a Bit?" },
+            { "notion": "44555a557e7a8118aa31cd5c6efe3e78", "title": "A Rose by Any Other Name" },
+            { "notion": "44555a557e7a81599a3ed0bffad9e052", "title": "Eight Is Enough" },
+            { "notion": "44555a557e7a810f9b8de81c0819fcdf", "title": "Codes" },
+            { "notion": "44555a557e7a811d9dc6ddcaf7b9f8b6", "title": "Back to the Byte" },
+            { "notion": "44555a557e7a81c79f37c1091cfb564d", "title": "The Magic Bus" },
+            { "notion": "44555a557e7a8120abaff1e092a54aa4", "title": "More Gate Combinations" },
+            { "notion": "44555a557e7a8177a0d7cbbadf1e867b", "title": "First Half of the Computer" },
+            { "notion": "44555a557e7a81a28de8cf76bf0a4410", "title": "Numbers" },
+            { "notion": "44555a557e7a81deb7dac71c1f6c9efe", "title": "Addresses" },
+            { "notion": "44555a557e7a8185b74ac8211d729ce8", "title": "The Other Half of the Computer" },
+            { "notion": "44555a557e7a81d8b664d8bee00fe058", "title": "More Gates" },
+            { "notion": "44555a557e7a8186b0e0e7c177b69ddf", "title": "Messing with Bytes" },
+            { "notion": "44555a557e7a81f19914fac58d4f3ef7", "title": "The Left and Right Shifters" },
+            { "notion": "44555a557e7a813db68bd3918e311f43", "title": "The NOTter" },
+            { "notion": "44555a557e7a81cf934bf0f72fe530b9", "title": "The ANDer" },
+            { "notion": "44555a557e7a816b963ee8dc72ca57ee", "title": "The ORer" },
+            { "notion": "44555a557e7a8153b305ebeb09e41403", "title": "The Exclusive ORer" },
+            { "notion": "44555a557e7a8198a8ddde7f5359c653", "title": "The Adder" },
+            { "notion": "44555a557e7a81c28291c056660fbb5a", "title": "The Comparator and Zero" },
+            { "notion": "44555a557e7a819784c6f2386d97a799", "title": "Logic" },
+            { "notion": "44555a557e7a815a9168fa7f02749e94", "title": "The Arithmetic and Logic Unit" },
+            { "notion": "44555a557e7a81d1a386dc45fd571912", "title": "More of the Processor" },
+            { "notion": "44555a557e7a8110b7c0cd0e75a63886", "title": "The Clock" },
+            { "notion": "44555a557e7a81ca9f93e13c29c528e6", "title": "Doing Something Useful" },
+            { "notion": "44555a557e7a81038fc0c3d8f763d434", "title": "Step by Step" },
+            { "notion": "44555a557e7a81bf898fce39ebbe9d28", "title": "Everything's Under Control" },
+            { "notion": "44555a557e7a8177961bef5613ae52c1", "title": "Doing Something Useful, Revisited" },
+            { "notion": "44555a557e7a81ffa1aece649d596cd7", "title": "What's Next?" },
+            { "notion": "44555a557e7a81e88ff3d48bb1c25ba8", "title": "The First Great Invention" },
+            { "notion": "44555a557e7a81ebb1a5ec5a9aa8883a", "title": "Instructions" },
+            { "notion": "44555a557e7a815db9fdf7cede372f1a", "title": "The Arithmetic or Logic Instruction" },
+            { "notion": "44555a557e7a81e59073c6294758e51e", "title": "The Load and Store Instructions" },
+            { "notion": "44555a557e7a81fea46ac46e532ddfa2", "title": "The Data Instruction" },
+            { "notion": "44555a557e7a81d5b4cac2002b420e66", "title": "The Second Great Invention" },
+            { "notion": "44555a557e7a813baf70c45a879ee54f", "title": "Another Way to Jump" },
+            { "notion": "44555a557e7a813390acd3c261c96069", "title": "The Third Great Invention" },
+            { "notion": "44555a557e7a81f4a0e5eb5159465a23", "title": "The Clear Flags Instruction" },
+            { "notion": "44555a557e7a8100a6cde17844619ee9", "title": "Ta Daa!" },
+            { "notion": "44555a557e7a817ea68ef21371ba5957", "title": "A Few More Words on Arithmetic" },
+            { "notion": "44555a557e7a81a68bbdf34e10e7febc", "title": "The Outside World" },
+            { "notion": "44555a557e7a810e8068f9e56c41576d", "title": "The Keyboard" },
+            { "notion": "44555a557e7a81eb96f8ca28d00a03b6", "title": "The Display Screen" },
+            { "notion": "44555a557e7a8193b601d4d20a893e99", "title": "Another Code" },
+            { "notion": "44555a557e7a81a3b12ad1099652dd30", "title": "The Final Word on Codes" },
+            { "notion": "44555a557e7a8162a0e7d59932fb2ed7", "title": "The Disk" },
+            { "notion": "44555a557e7a81fa90d9d4ce233ee423", "title": "Excuse Me Ma'am" },
+            { "notion": "44555a557e7a8151b352e24f4c466477", "title": "That's All Folks" },
+            { "notion": "44555a557e7a810c8706e1a2474e89a7", "title": "Hardware and Software" },
+            { "notion": "44555a557e7a8190812ac06ee98f0f47", "title": "Programs" },
+            { "notion": "44555a557e7a813eb4d4e24283f4e95a", "title": "The Operating System" },
+            { "notion": "44555a557e7a8132b5f4dce348db2c2a", "title": "Languages" },
+            { "notion": "44555a557e7a8116a2b2e4b47b211534", "title": "The File System" },
+            { "notion": "44555a557e7a81878e56fc2e7785f369", "title": "Errors" },
+            { "notion": "44555a557e7a8113b9f6e1d1008e3316", "title": "Computer Diseases?" },
+            { "notion": "44555a557e7a8151b600dff52a0f87a5", "title": "Firmware" },
+            { "notion": "44555a557e7a8175b89fc7284d7915c0", "title": "Boots" },
+            { "notion": "44555a557e7a81fba5aef8b3c14e2fc2", "title": "Digital vs. Analog" },
+            { "notion": "44555a557e7a8129839bfdb59b0d12a2", "title": "I Lied - Sort of" },
+            { "notion": "44555a557e7a819fba46c3f8b6a2aad0", "title": "Full Disclosure" },
+            { "notion": "44555a557e7a8197bd06c83e4a759c2a", "title": "Philosophy" }
           ]
         }
       ]
