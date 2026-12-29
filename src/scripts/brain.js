@@ -139,8 +139,9 @@
         };
         neurons.push(hub); byId[hub.id] = hub; A.topics.push(hub);
         var m = t.entries.length;
+        var fan = 0.12 * Math.sqrt(Math.max(1, m / 14)); // topics with many notes get a wider fan
         t.entries.forEach(function (entry, e) {
-          var el = around(local, 0.08 + 0.12 * Math.sqrt((e + 0.5) / m), e * 2.399963);
+          var el = around(local, 0.08 + fan * Math.sqrt((e + 0.5) / m), e * 2.399963);
           var se = onSurface(h, el, 0.03);
           var nn = {
             kind: 'entry', id: 'entry:' + t.id + ':' + e, name: entry.title, area: A, topic: hub, index: e,

@@ -27,6 +27,10 @@ Usa el conector de Notion (`notion-fetch` y `notion-query-data-sources` en modo 
   - Si el hijo es una **base de datos**, el área tiene un solo tema con su mismo nombre e ID.
 - Dentro de un tema que es **base de datos**, cada fila es una **nota**.
   Un tema que es **página** no tiene notas.
+- **Books es distinta** (`43d55a557e7a81aab98ee5f8652d9c38`). Sus dos bases de datos no son temas:
+  - Cada fila de **Library** es un libro, y cada libro es un **tema** (su `notion` es el ID de la fila).
+  - Cada fila de **Reading Notes** es una **nota** del libro que indica su relación `Book`.
+    Van en el orden de `Chapter`. De estas filas lee solo `Entry`, `Book` y `Chapter`.
 - Ignora los bloques que no son páginas ni bases de datos.
 
 Compara por ID, sin guiones y en minúsculas, nunca por título.
